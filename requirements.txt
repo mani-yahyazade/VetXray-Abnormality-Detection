@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+scipy
+scikit-learn
+scikit-image
+pillow
+pydicom
+openpyxl
+torch
+torchvision
+torchxrayvision
+jupyter
